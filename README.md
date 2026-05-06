@@ -26,10 +26,8 @@ The automation validates whether Singlish inputs are correctly converted into Si
 
 ## Repository Link
 
-Paste your GitHub repository link here after uploading:
+https://github.com/shanalie26/Chat-Translator-Automation-Testing
 
-```text
-https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME
 ```
 
 ---
